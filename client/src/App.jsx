@@ -17,7 +17,7 @@ export default function App() {
   const [showNavigationNotice, setShowNavigationNotice] = useState(false);
 
   function handleNavigationClick(event) {
-    const link = event.target.closest("a");
+    const link = event.target.closest("a.restricted-resource-link");
     if (!link || event.defaultPrevented) return;
     event.preventDefault();
     setShowNavigationNotice(true);
