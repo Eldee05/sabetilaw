@@ -35,7 +35,7 @@ export default function Hero() {
             <div className="paper-footer">PREAMBLE · SEPTEMBER 17, 1787</div>
           </div>
           <div className="authority-reference">
-            <img className="authority-flag" src="https://www.justice.gov/sites/default/files/styles/featured_group_content_image/public/2022-11/our-work-graphic-doj-flag.png?itok=ZQP_dFzt" alt="U.S. Department of Justice flag outside its headquarters" />
+            <img className="authority-flag" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Flag_of_the_United_States_Department_of_Justice.png" alt="Flag of the United States Department of Justice" loading="eager" onError={(event) => { event.currentTarget.hidden = true; }} />
             <div className="authority-copy">
               <span>U.S. FEDERAL JUSTICE SYSTEM</span>
               <strong>U.S. Department of Justice</strong>
