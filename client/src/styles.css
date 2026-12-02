@@ -1213,20 +1213,16 @@ img, video, iframe { max-width: 100%; }
   padding: 0;
 }
 .us-gov-strip .flag-mark::before {
-  content: "✦ ✦ ✦\A ✦ ✦ ✦";
-  white-space: pre;
+  content: "";
   position: absolute;
   z-index: 1;
   top: 0;
   left: 0;
   width: 43%;
   height: 54%;
-  padding-top: 1px;
-  background: #3c3b6e;
-  color: #fff;
-  font: 3.5px/4px Arial, sans-serif;
-  letter-spacing: .1px;
-  text-align: center;
+  background-color: #3c3b6e;
+  background-image: radial-gradient(circle, #fff 0.65px, transparent 0.8px);
+  background-size: 3px 2px;
 }
 
 /* Only the three footer government-resource links open the contact notice. */
