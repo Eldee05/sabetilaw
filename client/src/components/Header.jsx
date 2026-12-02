@@ -27,7 +27,7 @@ export default function Header() {
     <>
       <div className="us-gov-strip">
         <div className="w us-gov-strip-inner">
-          <span className="flag-mark" aria-hidden="true"><i /><i /><i /><i /><i /><i /><i /></span>
+          <span className="flag-mark" role="img" aria-label="United States flag" />
           <span>An intermediary organisation operating within its licensed remit</span>
           <a href="https://www.usa.gov/" target="_blank" rel="noopener noreferrer">U.S. government information <span aria-hidden="true">↗</span></a>
         </div>
