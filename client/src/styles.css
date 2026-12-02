@@ -1105,3 +1105,90 @@ img, video, iframe { max-width: 100%; }
   html { scroll-behavior: auto; }
   .hero-copy, .constitution-panel { animation: none !important; }
 }
+
+
+/* Accessible mobile navigation menu */
+.mobile-menu-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 4px;
+  flex: 0 0 48px;
+  width: 48px;
+  min-height: 44px;
+  padding: 7px 5px 5px;
+  border: 1px solid #9baab7;
+  border-radius: 2px;
+  background: #fff;
+  color: #12365a;
+  cursor: pointer;
+}
+.mobile-menu-toggle > span {
+  display: block;
+  width: 21px;
+  height: 2px;
+  background: #12365a;
+  transition: transform .18s ease, opacity .18s ease;
+}
+.mobile-menu-toggle small {
+  color: #12365a;
+  font: 700 8px/1 Arial, sans-serif;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.mobile-menu-toggle.is-active > span:first-child { transform: translateY(6px) rotate(45deg); }
+.mobile-menu-toggle.is-active > span:nth-child(2) { opacity: 0; }
+.mobile-menu-toggle.is-active > span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+
+@media (max-width: 760px) {
+  .masthead { gap: 9px; }
+  .mobile-menu-toggle { display: inline-flex; margin-left: 0; }
+  .masthead-contact { margin-left: auto; }
+  .nav-band { display: none; }
+  .nav-band.is-open {
+    display: block;
+    border-top: 1px solid #36536d;
+    box-shadow: 0 12px 20px rgb(5 25 43 / 18%);
+  }
+  .nav-band-inner {
+    display: block;
+    width: 100%;
+    max-width: none;
+    padding: 7px 17px 12px;
+  }
+  .nav-band nav {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    gap: 0;
+    overflow: visible;
+    padding: 0;
+  }
+  .nav-band nav a {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 47px;
+    width: 100%;
+    padding: 10px 8px;
+    border-bottom: 1px solid rgb(255 255 255 / 15%);
+    font-size: 13px;
+    white-space: normal;
+  }
+  .nav-band nav a:hover { background: #244b70; }
+  .nav-band .nav-enquiry {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 46px;
+    margin-top: 9px;
+    padding: 0 13px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 380px) {
+  .masthead { gap: 7px; }
+  .mobile-menu-toggle { flex-basis: 44px; width: 44px; }
+}
